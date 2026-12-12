@@ -1,9 +1,9 @@
 {
   "windows": {
-    "versione": "3.3",
-    "indirizzo": "https://github.com/Metauein/zurc-check-download/releases/download/v3.3/ZurcCheck-Setup-3.3.exe",
-    "sha256": "1e24584946d8b163f3eba783487408ac341ccd9d5d8c6d881eb2cf5b1304d246",
-    "note": "Invito via email, schermata di accesso con Ricordami, password dimenticata, guida per installare il profilo"
+    "versione": "3.5",
+    "indirizzo": "https://github.com/Metauein/zurc-check-download/releases/download/v3.5/ZurcCheck-Setup-3.5.exe",
+    "sha256": "4401f88f08de32001b1731d00503b3788021f767258a8e0641eec55d4ba806a3",
+    "note": "Programma in 9 lingue (anche arabo e urdu), lingua separata per report ed etichette, correzioni di sicurezza, novità mostrate dopo l aggiornamento"
   },
   "mac": {
     "versione": "3.0",
