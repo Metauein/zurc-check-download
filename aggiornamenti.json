@@ -6,9 +6,9 @@
     "note": "Programma in 9 lingue (anche arabo e urdu), lingua separata per report ed etichette, correzioni di sicurezza, novità mostrate dopo l aggiornamento"
   },
   "mac": {
-    "versione": "3.0",
-    "indirizzo": "",
-    "sha256": "",
-    "note": ""
+    "versione": "3.5",
+    "indirizzo": "https://github.com/Metauein/zurc-check-download/releases/download/v3.5/ZurcCheck-Mac-3.5.zip",
+    "sha256": "9c532e1d6555df9f07930e52834749fa63a1754efdaa9323d145fa96f225e81e",
+    "note": "Programma in 9 lingue, report ed etichette nella lingua del cliente, correzioni di sicurezza, aggiornamento automatico anche su Mac"
   }
 }
